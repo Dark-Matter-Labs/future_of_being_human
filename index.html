@@ -1,0 +1,1466 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Future of Being Human — An Existential Crisis</title>
+  <meta name="description" content="Concept paper on labour-unit collapse, behavioural commodity capture, and the Future of Being Human Portfolio." />
+  <style>
+    :root {
+      --shadow: #192640;
+      --midtone: #F27F3D;
+      --highlight: #FFFFFF;
+      --measure: 78ch;
+      --phi-major: 61.8fr;
+      --phi-minor: 38.2fr;
+      --display: Inter, Helvetica Neue, Arial, sans-serif;
+      --body: Crimson Pro, Georgia, Times New Roman, serif;
+      --mono: DM Mono, Courier New, monospace;
+    }
+
+    * { box-sizing: border-box; }
+
+    html {
+      scroll-behavior: smooth;
+      background: var(--shadow);
+      color: var(--highlight);
+    }
+
+    body {
+      margin: 0;
+      background: var(--shadow);
+      color: var(--highlight);
+      font-family: var(--body);
+      font-size: 21px;
+      line-height: 1.68;
+      text-rendering: geometricPrecision;
+    }
+
+    a {
+      color: var(--midtone);
+      text-decoration: none;
+      border-bottom: 1.5px solid var(--midtone);
+    }
+
+    ::selection {
+      background: var(--midtone);
+      color: var(--shadow);
+    }
+
+    .page {
+      min-height: 100vh;
+      background:
+        repeating-linear-gradient(90deg, var(--shadow) 0, var(--shadow) 33px, var(--highlight) 33px, var(--highlight) 34px);
+      background-size: 89px 89px;
+    }
+
+    .surface {
+      background: var(--shadow);
+      min-height: 100vh;
+    }
+
+    .wrap {
+      width: min(1440px, calc(100vw - 42px));
+      margin: 0 auto;
+    }
+
+    .hero {
+      min-height: 100vh;
+      display: grid;
+      grid-template-columns: var(--phi-major) var(--phi-minor);
+      gap: 55px;
+      align-items: end;
+      padding: 89px 0 55px;
+      border-bottom: 1.5px solid var(--highlight);
+    }
+
+    .kicker,
+    .label,
+    .small,
+    .toc,
+    .caption,
+    .diagram-label,
+    .diagram-note,
+    .meta,
+    .tag,
+    .quote-note {
+      font-family: var(--mono);
+      letter-spacing: 0.02em;
+    }
+
+    .kicker {
+      font-size: 15px;
+      line-height: 1.45;
+      color: var(--midtone);
+      margin: 0 0 34px;
+      text-transform: uppercase;
+    }
+
+    h1, h2, h3, h4 {
+      font-family: var(--display);
+      font-weight: 450;
+      letter-spacing: -0.035em;
+      line-height: 1.05;
+      margin: 0;
+    }
+
+    h1 {
+      font-size: clamp(52px, 8.5vw, 142px);
+      max-width: 11ch;
+    }
+
+    h2 {
+      font-size: clamp(34px, 4.2vw, 72px);
+      margin-bottom: 34px;
+    }
+
+    h3 {
+      font-size: clamp(26px, 2.2vw, 40px);
+      margin: 55px 0 21px;
+    }
+
+    h4 {
+      font-size: 24px;
+      margin: 34px 0 13px;
+      letter-spacing: -0.015em;
+    }
+
+    p {
+      max-width: var(--measure);
+      margin: 0 0 21px;
+    }
+
+    .lead {
+      font-size: clamp(24px, 2.2vw, 38px);
+      line-height: 1.35;
+      max-width: 36ch;
+      margin: 34px 0 0;
+    }
+
+    .hero .lead {
+      border-left: 2.5px solid var(--midtone);
+      padding-left: 21px;
+    }
+
+    .meta-block {
+      display: grid;
+      gap: 13px;
+      align-self: stretch;
+      align-content: end;
+      border-left: 1.5px solid var(--highlight);
+      padding-left: 34px;
+    }
+
+    .meta {
+      font-size: 14px;
+      line-height: 1.5;
+      text-transform: uppercase;
+    }
+
+    .meta strong {
+      font-family: var(--display);
+      font-weight: 500;
+      letter-spacing: 0;
+      text-transform: none;
+    }
+
+
+    .brand-row {
+      display: flex;
+      align-items: center;
+      gap: 21px;
+      margin-bottom: 34px;
+    }
+
+    .brand-logo {
+      width: 89px;
+      height: 89px;
+      border: 1.5px solid var(--highlight);
+      image-rendering: pixelated;
+      flex: 0 0 auto;
+      background: var(--highlight);
+    }
+
+    .brand-copy {
+      font-family: var(--mono);
+      font-size: 13px;
+      line-height: 1.55;
+      text-transform: uppercase;
+      color: var(--highlight);
+    }
+
+    .brand-copy span {
+      display: block;
+      color: var(--midtone);
+    }
+
+    .credit-line {
+      font-family: var(--mono);
+      font-size: 13px;
+      line-height: 1.65;
+      text-transform: uppercase;
+      border-top: 1.5px solid var(--highlight);
+      padding-top: 21px;
+      margin-top: 21px;
+    }
+
+    .credit-line strong {
+      font-family: var(--display);
+      font-weight: 500;
+      letter-spacing: 0;
+      text-transform: none;
+    }
+
+    .hero-diagram {
+      margin-top: 34px;
+      border: 1.5px solid var(--highlight);
+      padding: 21px;
+      min-height: 330px;
+      background: var(--shadow);
+    }
+
+    svg {
+      display: block;
+      width: 100%;
+      height: auto;
+      font-family: var(--display);
+    }
+
+    .stroke { stroke: var(--highlight); }
+    .stroke-accent { stroke: var(--midtone); }
+    .stroke-shadow { stroke: var(--shadow); }
+    .fill-dark { fill: var(--shadow); }
+    .fill-light { fill: var(--highlight); }
+    .fill-accent { fill: var(--midtone); }
+    .text-light { fill: var(--highlight); }
+    .text-dark { fill: var(--shadow); }
+    .text-accent { fill: var(--midtone); }
+    .dash { stroke-dasharray: 8 8; }
+    .thin { stroke-width: .75; }
+    .struct { stroke-width: 1.5; }
+    .emphasis { stroke-width: 2.5; }
+    .diagram-text { font-size: 15px; letter-spacing: -0.01em; font-weight: 400; }
+    .diagram-small { font-size: 11px; font-family: var(--mono); letter-spacing: 0.02em; }
+
+    .hatch-dark {
+      background: repeating-linear-gradient(135deg, var(--highlight) 0, var(--highlight) 1px, var(--shadow) 1px, var(--shadow) 13px);
+    }
+
+    .hatch-light {
+      background: repeating-linear-gradient(135deg, var(--shadow) 0, var(--shadow) 1px, var(--highlight) 1px, var(--highlight) 13px);
+    }
+
+    .nav-shell {
+      display: grid;
+      grid-template-columns: 280px minmax(0, 1fr);
+      gap: 55px;
+      align-items: start;
+    }
+
+    .toc {
+      position: sticky;
+      top: 21px;
+      padding: 21px 0 55px;
+      font-size: 13px;
+      line-height: 1.5;
+      text-transform: uppercase;
+      min-height: 100vh;
+      border-right: 1.5px solid var(--highlight);
+    }
+
+    .toc .toc-title {
+      color: var(--midtone);
+      margin-bottom: 21px;
+    }
+
+    .toc a {
+      display: block;
+      color: var(--highlight);
+      border-bottom: 0;
+      padding: 8px 13px 8px 0;
+    }
+
+    .toc a:hover {
+      color: var(--midtone);
+    }
+
+    main {
+      padding: 89px 0;
+    }
+
+    section {
+      padding: 89px 0;
+      border-bottom: 1.5px solid var(--highlight);
+    }
+
+    .section-head {
+      display: grid;
+      grid-template-columns: var(--phi-minor) var(--phi-major);
+      gap: 34px;
+      align-items: start;
+      margin-bottom: 55px;
+    }
+
+    .section-index {
+      font-family: var(--mono);
+      font-size: 15px;
+      line-height: 1.5;
+      color: var(--midtone);
+      text-transform: uppercase;
+    }
+
+    .body-grid {
+      display: grid;
+      grid-template-columns: var(--phi-minor) var(--phi-major);
+      gap: 34px;
+      align-items: start;
+    }
+
+    .body-grid .side-note {
+      font-family: var(--mono);
+      font-size: 14px;
+      line-height: 1.65;
+      padding-top: 8px;
+      color: var(--highlight);
+    }
+
+    .side-note span,
+    .caption span,
+    .quote-note span {
+      color: var(--midtone);
+    }
+
+    .pull {
+      border-left: 2.5px solid var(--midtone);
+      padding: 21px 0 21px 21px;
+      margin: 34px 0;
+      font-size: clamp(24px, 2vw, 34px);
+      line-height: 1.38;
+      max-width: 38ch;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 21px;
+      margin: 34px 0;
+    }
+
+    .card {
+      border: 1.5px solid var(--highlight);
+      padding: 21px;
+      background: var(--shadow);
+    }
+
+    .card.light {
+      background: var(--highlight);
+      color: var(--shadow);
+      border-color: var(--highlight);
+    }
+
+    .card.accent {
+      background: var(--midtone);
+      color: var(--shadow);
+      border-color: var(--midtone);
+    }
+
+    .card h3, .card h4 {
+      margin-top: 0;
+    }
+
+    .card p:last-child { margin-bottom: 0; }
+
+    .tag {
+      display: inline-block;
+      font-size: 12px;
+      line-height: 1.4;
+      padding: 5px 8px;
+      border: 1.5px solid currentColor;
+      margin-bottom: 21px;
+      text-transform: uppercase;
+    }
+
+    .tag.accent {
+      background: var(--midtone);
+      color: var(--shadow);
+      border-color: var(--midtone);
+    }
+
+    .diagram-panel {
+      border: 1.5px solid var(--highlight);
+      padding: 21px;
+      margin: 55px 0;
+      background: var(--shadow);
+    }
+
+    .diagram-panel.light {
+      background: var(--highlight);
+      color: var(--shadow);
+      border-color: var(--highlight);
+    }
+
+    .diagram-title {
+      display: flex;
+      justify-content: space-between;
+      gap: 21px;
+      align-items: baseline;
+      margin-bottom: 21px;
+      font-family: var(--mono);
+      font-size: 13px;
+      line-height: 1.4;
+      text-transform: uppercase;
+    }
+
+    .diagram-title span:last-child {
+      color: var(--midtone);
+    }
+
+    .caption {
+      font-size: 14px;
+      line-height: 1.6;
+      max-width: 80ch;
+      margin-top: 13px;
+    }
+
+    .value-table {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0;
+      margin: 55px 0;
+      border: 1.5px solid var(--highlight);
+    }
+
+    .value-table > div {
+      padding: 34px;
+      border-right: 1.5px solid var(--highlight);
+    }
+
+    .value-table > div:last-child { border-right: 0; }
+
+    .value-table h3 { margin-top: 0; }
+
+    .value-table ul {
+      margin: 21px 0 0;
+      padding: 0;
+      list-style: none;
+      font-family: var(--mono);
+      font-size: 15px;
+      line-height: 1.7;
+    }
+
+    .value-table li {
+      border-top: 1.5px solid currentColor;
+      padding: 8px 0;
+    }
+
+    .portfolio-grid {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 13px;
+      margin: 55px 0;
+    }
+
+    .portfolio-item {
+      border: 1.5px solid var(--highlight);
+      padding: 21px;
+      min-height: 340px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .portfolio-item .number {
+      font-family: var(--mono);
+      color: var(--midtone);
+      font-size: 13px;
+      margin-bottom: 34px;
+    }
+
+    .portfolio-item h3 {
+      font-size: 25px;
+      margin: 0 0 21px;
+    }
+
+    .portfolio-item p {
+      font-size: 18px;
+      line-height: 1.55;
+      margin-bottom: 0;
+    }
+
+    .portfolio-item:nth-child(1) {
+      background: var(--midtone);
+      color: var(--shadow);
+      border-color: var(--midtone);
+    }
+
+    .portfolio-item:nth-child(1) .number { color: var(--shadow); }
+
+    .quote-block {
+      border: 1.5px solid var(--highlight);
+      padding: 34px;
+      margin: 55px 0;
+      background: var(--shadow);
+    }
+
+    .quote-block p {
+      font-size: clamp(26px, 3vw, 48px);
+      line-height: 1.18;
+      font-family: var(--display);
+      letter-spacing: -0.03em;
+      max-width: 22ch;
+      margin-bottom: 21px;
+    }
+
+    .quote-note {
+      font-size: 14px;
+      line-height: 1.6;
+      max-width: 70ch;
+    }
+
+    .longform h3:first-child { margin-top: 0; }
+
+    .definition {
+      display: grid;
+      grid-template-columns: var(--phi-minor) var(--phi-major);
+      gap: 34px;
+      padding: 34px 0;
+      border-top: 1.5px solid var(--highlight);
+    }
+
+    .definition:last-child { border-bottom: 1.5px solid var(--highlight); }
+
+    .definition .term {
+      font-family: var(--display);
+      font-size: 28px;
+      line-height: 1.1;
+      letter-spacing: -0.02em;
+    }
+
+    .definition .desc p { margin-bottom: 0; }
+
+    .footer {
+      padding: 89px 0;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: var(--phi-major) var(--phi-minor);
+      gap: 55px;
+      align-items: start;
+    }
+
+    .footer h2 {
+      max-width: 12ch;
+    }
+
+
+
+    .references-list {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 21px;
+      margin-top: 55px;
+    }
+
+    .reference-item {
+      border: 1.5px solid var(--highlight);
+      padding: 21px;
+      background: var(--shadow);
+      min-height: 260px;
+      display: grid;
+      grid-template-rows: auto auto 1fr;
+      gap: 13px;
+    }
+
+    .reference-item.accent {
+      background: var(--midtone);
+      color: var(--shadow);
+      border-color: var(--midtone);
+    }
+
+    .reference-item.light {
+      background: var(--highlight);
+      color: var(--shadow);
+      border-color: var(--highlight);
+    }
+
+    .reference-item a {
+      color: inherit;
+      border-bottom: 1.5px solid currentColor;
+    }
+
+    .reference-number,
+    .reference-meta,
+    .reference-use {
+      font-family: var(--mono);
+      font-size: 12px;
+      line-height: 1.55;
+      text-transform: uppercase;
+      letter-spacing: 0.02em;
+    }
+
+    .reference-number {
+      color: var(--midtone);
+    }
+
+    .reference-item.accent .reference-number,
+    .reference-item.light .reference-number {
+      color: var(--shadow);
+    }
+
+    .reference-title {
+      font-family: var(--display);
+      font-size: 22px;
+      line-height: 1.18;
+      letter-spacing: -0.02em;
+      margin: 0;
+    }
+
+    .reference-use {
+      align-self: end;
+      border-top: 1.5px solid currentColor;
+      padding-top: 13px;
+    }
+
+    .source-note {
+      font-family: var(--mono);
+      font-size: 13px;
+      line-height: 1.65;
+      border-left: 1.5px solid var(--midtone);
+      padding-left: 21px;
+    }
+
+    @media (max-width: 1100px) {
+      .hero,
+      .nav-shell,
+      .section-head,
+      .body-grid,
+      .definition,
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+      .toc {
+        position: static;
+        min-height: auto;
+        border-right: 0;
+        border-bottom: 1.5px solid var(--highlight);
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 0 21px;
+      }
+      .toc .toc-title { grid-column: 1 / -1; }
+      .meta-block { border-left: 0; padding-left: 0; }
+      .portfolio-grid, .references-list { grid-template-columns: 1fr 1fr; }
+    }
+
+    @media (max-width: 760px) {
+      body { font-size: 19px; }
+      .wrap { width: min(100vw - 26px, 100%); }
+      .hero { padding-top: 55px; gap: 34px; }
+      .cards,
+      .value-table,
+      .portfolio-grid,
+      .references-list { grid-template-columns: 1fr; }
+      .value-table > div { border-right: 0; border-bottom: 1.5px solid var(--highlight); }
+      .value-table > div:last-child { border-bottom: 0; }
+      .toc { grid-template-columns: 1fr; font-size: 12px; }
+      section { padding: 55px 0; }
+      main { padding: 55px 0; }
+      .diagram-panel { overflow-x: auto; }
+      .diagram-panel svg { min-width: 760px; }
+    }
+
+    @media print {
+      html, body, .surface, .page { background: var(--highlight); color: var(--shadow); }
+      .toc { display: none; }
+      .nav-shell, .hero, .section-head, .body-grid, .footer-grid { grid-template-columns: 1fr; }
+      section, .hero { border-bottom: 1.5px solid var(--shadow); }
+      a { color: var(--shadow); border-bottom-color: var(--shadow); }
+      .card, .diagram-panel, .quote-block, .portfolio-item { border-color: var(--shadow); }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <div class="surface">
+      <header class="wrap hero" id="top">
+        <div>
+          <div class="brand-row" aria-label="Document identity">
+            <img class="brand-logo" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGQAAABkCAYAAABw4pVUAAACeElEQVR4nO2c4ZHCIBBG15trQgvQNrRy67AB2/B+OMxpJAQCkS/Z9/4ZkxzDy7JLTtjtj+eHgQw/vRsA7yBEDISI8Ts8cL9de7TDLYfT5e0zESIGQsRAiBgIEQMhYnxUWfDOsAqaqkLD+XOrVSJkhMPp8iEjHE9dk3NeCoTMoFRUCQiJEBumUkNQKxlmCJnk228uEFLJa3S0kIeQClrLMKPsbQZJfQXMkYSQCK/DT+jUlpVUCoasDMZm67G8UZtXiJARev2jjghJEKQcTpdsQbUiiZAMvhktCBEDIWIgRAyEiIEQMRAiBkLEQIgYCBEDIWIgRAyEiIEQMRAiBkLEQIgYCBEDIWIgRAyEiIEQMRAiBkLEQIgYCBEDIWIgRAyEiFH86/clFq6wR9c/EssRllg8uVbkhqyxLS28ICck4FWKrBAzn1KkhZj5k9I8qeck5dJOLlnjt3a6VFmxdeDwpPuQlfvkexEnMQ+5365f6/Cxv1P7YGxu85kcKbFckrqmZGic2isx9/rUPXLoPmS9skTiLp1oDs+dM1GtiXYpIa2Z2zEtNpxhE8zG9Coi5IR4mW+MIZPUc6mZJNbOf0oKivB9aVvlImQJYtu8Tm39GrtHzrFaNi+kRael7tFayuaF1MK+vQ1ZY4GwaSFrBCFirE7IGoehEuSEeHnNPoacEO8gRAwpId6HKzMxIVNsPaGbCQkhOp50f9ubK8JDdJh1FEJExGkuhOUKdcjkkDE8yTATF+JNhpmwEI8yzASqrCFeRQRkhHgXEegmREVA6iesPdq42x/Pj96N8MzwYZBN6l5BiBgIEQMhYiBEjI8qC/pChIiBEDEQIsYfQGO+bJ9fEfcAAAAASUVORK5CYII=" alt="Dark Matter Labs Dm04 logo" />
+            <div class="brand-copy"><span>Dm04 / Being Human</span>Dark Matter Labs</div>
+          </div>
+          <p class="kicker">Future of Being Human / concept paper</p>
+          <h1>Future of Being Human</h1>
+          <p class="lead">An existential crisis of labour-unit value, behavioural commodity capture, and the infrastructures required to keep the human discoverable.</p>
+          <div class="credit-line">Written and built by <strong>Indy Johar</strong><br />With credit to contributions from <strong>Adam Purvis</strong>, <strong>Eunsoo Lee</strong> and <strong>Amelia Kuch</strong>.</div>
+        </div>
+        <div class="meta-block">
+          <div class="meta">Status<br><strong>Concept paper</strong></div>
+          <div class="meta">Authorship<br><strong>Written and built by Indy Johar. With credit to Adam Purvis, Eunsoo Lee and Amelia Kuch.</strong></div>
+          <div class="meta">Core thesis<br><strong>Commodity value captures the human as a unit. Optionality value protects the human as a becoming.</strong></div>
+          <div class="meta">Portfolio functions<br><strong>Resistance / Resilience / Deep research / Optionality infrastructure / Machine symbiosis</strong></div>
+          <div class="hero-diagram" aria-label="Diagram showing labour-unit collapse leading to behavioural capture and the Future of Being Human portfolio response.">
+            <svg viewBox="0 0 560 360" role="img">
+              <defs>
+                <pattern id="hatch" patternUnits="userSpaceOnUse" width="12" height="12" patternTransform="rotate(45)">
+                  <rect width="12" height="12" fill="#192640"></rect>
+                  <rect width="1.5" height="12" fill="#FFFFFF"></rect>
+                </pattern>
+                <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                  <path d="M 0 0 L 10 5 L 0 10 z" fill="#FFFFFF"></path>
+                </marker>
+              </defs>
+              <rect x="18" y="22" width="172" height="74" fill="#F27F3D" stroke="#FFFFFF" stroke-width="1.5"></rect>
+              <text x="34" y="53" class="diagram-text text-dark">labour-unit</text>
+              <text x="34" y="73" class="diagram-text text-dark">valuation collapses</text>
+              <text x="34" y="90" class="diagram-small text-dark">risk node</text>
+              <line x1="190" y1="59" x2="283" y2="59" stroke="#FFFFFF" stroke-width="1.5" marker-end="url(#arrow)"></line>
+              <rect x="284" y="22" width="186" height="74" fill="url(#hatch)" stroke="#FFFFFF" stroke-width="1.5"></rect>
+              <text x="302" y="53" class="diagram-text text-light">behavioural</text>
+              <text x="302" y="73" class="diagram-text text-light">commodity capture</text>
+              <text x="302" y="90" class="diagram-small text-accent">constraint</text>
+              <line x1="377" y1="96" x2="377" y2="150" stroke="#FFFFFF" stroke-width="1.5" marker-end="url(#arrow)"></line>
+              <rect x="88" y="150" width="424" height="124" fill="#192640" stroke="#FFFFFF" stroke-width="1.5" stroke-dasharray="8 8"></rect>
+              <text x="110" y="184" class="diagram-text text-light">Future of Being Human Portfolio</text>
+              <text x="110" y="207" class="diagram-small text-light">resist capture · prevent abandonment · reopen the human</text>
+              <text x="110" y="226" class="diagram-small text-light">build optionality infrastructure · design tender machines</text>
+              <line x1="110" y1="248" x2="484" y2="248" stroke="#F27F3D" stroke-width="2.5"></line>
+              <line x1="110" y1="257" x2="484" y2="257" stroke="#F27F3D" stroke-width="1.5"></line>
+              <line x1="110" y1="266" x2="484" y2="266" stroke="#F27F3D" stroke-width=".75"></line>
+              <text x="110" y="314" class="diagram-text text-light">relational optionality field</text>
+              <line x1="110" y1="324" x2="484" y2="324" stroke="#FFFFFF" stroke-width=".75" stroke-dasharray="6 6"></line>
+            </svg>
+          </div>
+        </div>
+      </header>
+
+      <div class="wrap nav-shell">
+        <nav class="toc" aria-label="Table of contents">
+          <div class="toc-title">Index</div>
+          <a href="#thesis">00 / thesis</a>
+          <a href="#proposition">01 / proposition</a>
+          <a href="#crisis">02 / existential crisis</a>
+          <a href="#commodity">03 / commodity capture</a>
+          <a href="#value">04 / value shift</a>
+          <a href="#misclassification">05 / misclassification</a>
+          <a href="#investment">06 / beyond investment</a>
+          <a href="#portfolio">07 / portfolio</a>
+          <a href="#resistance">08 / resistance</a>
+          <a href="#resilience">09 / resilience</a>
+          <a href="#research">10 / deep research</a>
+          <a href="#optionality">11 / optionality infrastructure</a>
+          <a href="#machines">12 / machine logics</a>
+          <a href="#tessellation">13 / tessellation</a>
+          <a href="#response">14 / response function</a>
+          <a href="#meaning">15 / meaning</a>
+          <a href="#intelligence">16 / doubt</a>
+          <a href="#evaluation">17 / evaluation</a>
+          <a href="#close">18 / close</a>
+          <a href="#references">19 / citations</a>
+        </nav>
+
+        <main>
+          <section id="thesis">
+            <div class="section-head">
+              <div class="section-index">00 / thesis</div>
+              <div>
+                <h2>The central thesis.</h2>
+                <p class="lead">The future of being human is a struggle between systems that close the human into commodity legibility and infrastructures that keep the human open as a source of future value.</p>
+              </div>
+            </div>
+            <div class="body-grid">
+              <aside class="side-note"><span>// frame</span><br>The portfolio is not a financial product. It is the operating form of a philosophical claim: commodity value closes; optionality value keeps open.</aside>
+              <div class="longform">
+                <p>The argument begins with one danger: the premature closure of the human. Modern civilisation has largely recognised human value through tasks, roles, credentials, wages, outputs, productivity, employability and economic contribution. The labour unit was never the human. It was a reduction of the human into an externally instructed and measurable unit of prescribed value.</p>
+                <p>Artificial intelligence exposes that reduction because it automates much of what the labour economy had already formalised as instruction, workflow, symbol, metric, classification and output. The crisis is not that human value disappears. The crisis is that the inherited grammar through which human value has been recognised can no longer carry the human.</p>
+                <p>The next danger is that the collapse of labour-unit value does not liberate the human. It may move the human from one commodity form to another: from labour commodity to behavioural commodity. The old economy extracted labour. The emerging machine economy risks extracting behaviour, attention, emotion, preference, gesture, intimacy, vulnerability, relation and becoming.</p>
+                <p>The response must therefore be organised as a portfolio, but not as a list of unrelated programmes. The portfolio is a civilisational response architecture. It has five functions: resistance to capture, resilience under de-labouring, deep research into the expanded human, infrastructures of optionality, and new machine logics for human-machine-ecological collaboration. Each function exists because without it the human is closed too early.</p>
+              </div>
+            </div>
+          </section>
+
+          <section id="proposition">
+            <div class="section-head">
+              <div class="section-index">01 / proposition</div>
+              <div>
+                <h2>The crisis is not human value. The crisis is human valuation.</h2>
+                <p class="lead">Human beings are not becoming valueless. The system that confused human contribution with labour, labour with instructability, and instructability with value is failing.</p>
+              </div>
+            </div>
+            <div class="body-grid">
+              <aside class="side-note"><span>// proposition</span><br>The crisis is treated as a collapse of the dominant modern grammar of human valuation, not as the disappearance of human value.</aside>
+              <div class="longform">
+                <p>The future of being human is not a narrow problem of automation, job displacement, welfare reform, future skills or artificial intelligence. It is an existential crisis because the dominant modern system through which human beings have been recognised, valued, organised, invested in and politically justified is beginning to fail.</p>
+                <p>That system has largely recognised humans as units of labour. To be valuable was to be useful to production. To be useful to production was to be capable of work. To be capable of work was to be inserted into a system of roles, tasks, credentials, wages, outputs, productivity measures and economic classifications. The human became legible as worker; the worker became legible as labour; and labour became the main grammar through which modern institutions recognised human value.</p>
+                <p>But the labour unit is not the human. It is a reduction of the human. It is a particular theory of work, intelligence and value. It defines the human as an externally instructed system: a person who can be given a task, measured against a predefined output and valued according to execution inside an already given frame. The goal is prescribed. The metric is prescribed. The structure of recognition is prescribed. The person is not primarily treated as a maker of meaning, but as an executor of meaning defined elsewhere.</p>
+                <p>Artificial intelligence exposes the poverty of that model. AI does not prove that human beings have no value left. It reveals that much of what modern economies called human value was already a machine-like theory of the human: instruction-following, task execution, symbolic manipulation, reporting, classification, optimisation, compliance and externally prescribed productivity. Machines are beginning to absorb this terrain not because they have exhausted the human, but because the labour economy had already reduced much of the human to the machine-like.</p>
+                <div class="pull">The danger is that civilisation mistakes the collapse of labour-unit value for the collapse of human value.</div>
+                <p>If this happens, people who are no longer needed as labour units may be reclassified as costs, dependents, risks, surplus populations, security problems, behavioural data sources or enemies. The labour-based social contract may fracture. The economic case for broad human development may weaken. Into the vacuum left by labour as a source of identity, purpose and social recognition, other meaning systems may rush in: distraction, resentment, securitisation, nationalism, othering and war.</p>
+                <p>The response must be a Future of Being Human Portfolio. Its purpose is not to save the labour-unit human. Its purpose is to build the conditions through which humans remain discoverable beyond labour, beyond behavioural capture and beyond machine-legible reduction.</p>
+              </div>
+            </div>
+          </section>
+
+          <section id="crisis">
+            <div class="section-head">
+              <div class="section-index">02 / crisis</div>
+              <div>
+                <h2>Why this is existential.</h2>
+                <p class="lead">This is not only a crisis of income. It is a crisis of recognition, meaning, investment, belonging and future-making.</p>
+              </div>
+            </div>
+            <div class="body-grid">
+              <aside class="side-note"><span>// definition</span><br>Existential here does not only mean physical extinction. It means the loss of conditions under which humans remain recognisable as valuable beings.</aside>
+              <div class="longform">
+                <p>An existential crisis does not only mean biological extinction. A civilisation can continue biologically while hollowing out the conditions of human becoming. It can keep people alive while reclassifying them as burdens. It can provide entertainment while withdrawing development. It can manage populations while abandoning human potential. It can automate labour while extracting behaviour. It can preserve order while cancelling futures.</p>
+                <p>The labour-unit model has carried too much of modern social life. Work has not only provided wages. It has also provided rhythm, status, identity, purpose, social membership, civic standing and a sense of future. If work fragments, collapses or loses its central role, all these associated structures become unstable.</p>
+                <p>The crisis is therefore not simply that people may lose jobs. It is that the dominant social grammar through which people have been recognised as contributors may fail. Once that grammar fails, people may become visible to institutions only as costs, claimants, dependents, risks or populations to be managed.</p>
+                <p>If we misread the crisis as a temporary labour-market disruption, the response will be reskilling, welfare patching and productivity reform. If we understand it as a crisis of human valuation, the response must be much deeper: a civilisational architecture for recognising, sustaining and expanding human becoming beyond labour.</p>
+              </div>
+            </div>
+          </section>
+
+          <section id="commodity">
+            <div class="section-head">
+              <div class="section-index">03 / commodity capture</div>
+              <div>
+                <h2>From labour commodity to behavioural commodity.</h2>
+                <p class="lead">The essential risk is not only that humans are displaced from work. It is that the human is moved from one commodity regime into another.</p>
+              </div>
+            </div>
+            <div class="body-grid">
+              <aside class="side-note"><span>// sequence</span><br>Labour extraction → behavioural scanning → predictive capture → misclassification → disinvestment → prescribed meaning.</aside>
+              <div class="longform">
+                <p>The old economy commodified human labour. The emerging machine economy risks commodifying human behaviour.</p>
+                <p>In the labour economy, humans became valuable where their time, skill, effort, attention and obedience could be organised into production. In the behavioural economy, humans become valuable where their gestures, preferences, emotions, movements, speech, biometrics, vulnerabilities, intimacies, relations and desires can be scanned, predicted, trained upon, monetised or used to build machine-owned value.</p>
+                <p>The old economy asked: what can this human do for production? The new extractive machine economy asks: what can this human reveal for prediction, persuasion, training, automation or control?</p>
+                <p>This second form of commodification may be more intimate than the first. Labour commodification extracts what people do. Behavioural commodification extracts traces of what people are, how they relate, what they fear, what they desire, where they move, how they attend, how they hesitate and what they might become.</p>
+                <p>This is the essential danger facing humans as units of labour. They may be displaced from the old economy as workers while being absorbed into the new economy as behavioural surfaces. The person becomes less necessary as labour but more valuable as signal. The human becomes less recognised as contributor but more captured as data.</p>
+              </div>
+            </div>
+          </section>
+
+          <section id="value">
+            <div class="section-head">
+              <div class="section-index">04 / value shift</div>
+              <div>
+                <h2>Commodity value closes. Optionality value keeps open.</h2>
+                <p class="lead">The philosophical pivot is not jobs versus machines. It is closure versus becoming.</p>
+              </div>
+            </div>
+            <div class="value-table" aria-label="Comparison of commodity value and optionality value">
+              <div>
+                <span class="tag accent">commodity value</span>
+                <h3>Value after classification.</h3>
+                <p>Commodity value is the value of something once it has been made bounded, legible, measurable, comparable, ownable, priceable, exchangeable and substitutable. When applied to human beings, it appears as labour unit, productivity unit, consumer unit, data unit, risk unit, welfare cost, care burden, learning outcome, behavioural profile or machine-training input.</p>
+                <ul>
+                  <li>captures the human as a known unit</li>
+                  <li>asks what can be extracted now</li>
+                  <li>makes the human legible to the system</li>
+                  <li>closes relation into exchange</li>
+                </ul>
+              </div>
+              <div>
+                <span class="tag">optionality value</span>
+                <h3>Value before and beyond classification.</h3>
+                <p>Optionality value is the value of keeping open what commodity value would prematurely close. It is the value of preserving and expanding the capacity for new forms of contribution, relation, learning, care, ecological stewardship, meaning-making, machine collaboration and civic life to emerge before the present system knows how to classify or price them.</p>
+                <ul>
+                  <li>protects the human as a becoming</li>
+                  <li>asks what futures must remain possible</li>
+                  <li>changes the system so the not-yet-legible can live</li>
+                  <li>keeps relation as capacity</li>
+                </ul>
+              </div>
+            </div>
+            <div class="body-grid">
+              <aside class="side-note"><span>// clarification</span><br>Optionality does not mean consumer choice, elite flexibility, or more services. It means distributed capacity to create pathways before existing pathways collapse.</aside>
+              <div class="longform">
+                <p>Optionality value is not consumer choice. It is not a wider menu of jobs, services, platforms, credentials or lifestyle options. It is not elite flexibility. It is not the ability of the wealthy to buy mobility, private education, technological advantage, legal arbitrage or escape.</p>
+                <p>The optionality at stake here is distributed, relational and civilisational. It is the capacity of a society to generate new pathways of becoming before inherited pathways collapse into abandonment, capture or violence.</p>
+                <p>Commodity value makes the human legible to the system. Optionality value asks how the system must change so that the not-yet-legible human can live.</p>
+              </div>
+            </div>
+          </section>
+
+          <section id="misclassification">
+            <div class="section-head">
+              <div class="section-index">05 / misclassification</div>
+              <div>
+                <h2>The first violence is misclassification.</h2>
+                <p class="lead">If the old economy can no longer classify people as useful labour units, it may reclassify them as costs, dependents, risks, surplus populations, security problems or enemies.</p>
+              </div>
+            </div>
+            <div class="diagram-panel" aria-label="Flow diagram of misclassification sequence">
+              <div class="diagram-title"><span>Flow / sequence</span><span>labour collapse → violence risk</span></div>
+              <svg viewBox="0 0 1040 240" role="img">
+                <defs>
+                  <marker id="arrow2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                    <path d="M 0 0 L 10 5 L 0 10 z" fill="#FFFFFF"></path>
+                  </marker>
+                </defs>
+                <rect x="20" y="74" width="150" height="68" fill="#F27F3D" stroke="#FFFFFF" stroke-width="1.5"></rect>
+                <text x="38" y="103" class="diagram-text text-dark">worker</text>
+                <text x="38" y="123" class="diagram-small text-dark">labour unit</text>
+                <line x1="170" y1="108" x2="245" y2="108" stroke="#FFFFFF" stroke-width="1.5" marker-end="url(#arrow2)"></line>
+                <rect x="246" y="74" width="150" height="68" fill="#192640" stroke="#FFFFFF" stroke-width="1.5"></rect>
+                <text x="264" y="103" class="diagram-text text-light">cost</text>
+                <text x="264" y="123" class="diagram-small text-light">fiscal pressure</text>
+                <line x1="396" y1="108" x2="471" y2="108" stroke="#FFFFFF" stroke-width="1.5" marker-end="url(#arrow2)"></line>
+                <rect x="472" y="74" width="150" height="68" fill="#192640" stroke="#FFFFFF" stroke-width="1.5"></rect>
+                <text x="490" y="103" class="diagram-text text-light">dependent</text>
+                <text x="490" y="123" class="diagram-small text-light">managed claim</text>
+                <line x1="622" y1="108" x2="697" y2="108" stroke="#FFFFFF" stroke-width="1.5" marker-end="url(#arrow2)"></line>
+                <rect x="698" y="74" width="150" height="68" fill="#192640" stroke="#FFFFFF" stroke-width="1.5"></rect>
+                <text x="716" y="103" class="diagram-text text-light">risk</text>
+                <text x="716" y="123" class="diagram-small text-light">security object</text>
+                <line x1="848" y1="108" x2="923" y2="108" stroke="#FFFFFF" stroke-width="1.5" marker-end="url(#arrow2)"></line>
+                <rect x="924" y="74" width="90" height="68" fill="#F27F3D" stroke="#FFFFFF" stroke-width="1.5"></rect>
+                <text x="940" y="103" class="diagram-text text-dark">enemy</text>
+                <text x="940" y="123" class="diagram-small text-dark">violence</text>
+                <line x1="20" y1="182" x2="1014" y2="182" stroke="#FFFFFF" stroke-width=".75" stroke-dasharray="8 8"></line>
+                <text x="20" y="205" class="diagram-small text-light">// [inference] pathway is a risk sequence, not an inevitability. The portfolio intervenes before classifications harden.</text>
+              </svg>
+            </div>
+            <div class="body-grid">
+              <aside class="side-note"><span>// claim</span><br>The crisis arrives as classification before distribution. What the old system cannot recognise may become invisible, then disposable.</aside>
+              <div class="longform">
+                <p>Misclassification is not merely an administrative failure. It is a form of social violence. When a society cannot recognise a form of contribution, it treats that contribution as non-existent. When it cannot recognise a person as productive, it may treat them as burdensome. When it cannot recognise doubt as intelligence, it treats doubt as inefficiency. When it cannot recognise care as a way of acting under uncertainty, it reduces care to service provision. When it cannot recognise craft as learning from consequence, it reduces craft to nostalgia or artisanal output. When it cannot recognise creativity as emergence, it reduces creativity to content.</p>
+                <p>This is why the crisis cannot be addressed only through reskilling, welfare reform or job transition policy. Those may matter, but they do not reach the underlying issue. The deeper question is whether civilisation can build new categories of recognition adequate to the expanded human before the old categories become violent.</p>
+              </div>
+            </div>
+          </section>
+
+          <section id="investment">
+            <div class="section-head">
+              <div class="section-index">06 / beyond investment</div>
+              <div>
+                <h2>The answer is not to make humans investable again.</h2>
+                <p class="lead">The deeper move is to build a civilisation in which human becoming does not require an investment case.</p>
+              </div>
+            </div>
+            <div class="body-grid">
+              <aside class="side-note"><span>// correction</span><br>The collapse of the human investment thesis names the danger. It should not become the solution.</aside>
+              <div class="longform">
+                <p>For much of modernity, broad investment in humans could be justified because humans were necessary to production. Education, health, housing, welfare, childcare, nutrition and public infrastructure had an economic return because the economy needed capable, disciplined, mobile, healthy and socially integrated workers. That was the bargain of the labour-unit economy.</p>
+                <p>But if capital increasingly seeks value through compute, models, platforms, robotics, autonomous systems, chips, data, energy infrastructures and machine intelligence, then the economic rationale for broad investment in humans comes under pressure. Humans are not only displaced from work. They risk being displaced from the investment imagination of society.</p>
+                <p>This is the second expulsion. The first expulsion is from labour. The second expulsion is from development. The first says humans are less necessary to production. The second says humans are therefore less worth developing.</p>
+                <p>Once a society stops seeing people as worth developing, it begins to manage them instead. It moves from education to distraction, from health to triage, from welfare to policing, from citizenship to population management, from public culture to pacification, and from shared flourishing to security architecture.</p>
+                <p>The response cannot simply be a new investment thesis. That language is too close to the system that is failing. It still asks humans to justify themselves as assets, returns, productive capacities or social goods competing for capital allocation.</p>
+                <p>Education, healthcare, housing, culture, care, ecological repair and machine access should not be defended merely as sectors with better moral language. They are conditions of human optionality. They keep open the possibility that humans can develop beyond the present system’s categories of value.</p>
+                <p>The question is not whether these domains produce economic return. The question is what forms of human future disappear when they are degraded, privatised, automated, securitised or abandoned.</p>
+              </div>
+            </div>
+          </section>
+
+          <section id="portfolio">
+            <div class="section-head">
+              <div class="section-index">07 / portfolio</div>
+              <div>
+                <h2>The Future of Being Human Portfolio.</h2>
+                <p class="lead">A structured civilisational response to the risk that humans are being moved from labour commodity to behavioural commodity.</p>
+              </div>
+            </div>
+            <div class="portfolio-grid" aria-label="Five portfolio domains">
+              <article class="portfolio-item">
+                <div>
+                  <div class="number">01 / resistance</div>
+                  <h3>Resist capture.</h3>
+                </div>
+                <p>Defend the human from labour abandonment, behavioural scanning, extractive legibility, synthetic flattening and over-certain machine classification.</p>
+              </article>
+              <article class="portfolio-item">
+                <div>
+                  <div class="number">02 / resilience</div>
+                  <h3>Prevent abandonment.</h3>
+                </div>
+                <p>Build distributed universal provision so de-labouring does not become disposability.</p>
+              </article>
+              <article class="portfolio-item">
+                <div>
+                  <div class="number">03 / research</div>
+                  <h3>Reopen the human.</h3>
+                </div>
+                <p>Study the human as embodied, relational, microbial, ecological, doubtful, tender, tentative and machine-coupled.</p>
+              </article>
+              <article class="portfolio-item">
+                <div>
+                  <div class="number">04 / optionality</div>
+                  <h3>Build new conditions.</h3>
+                </div>
+                <p>Create situated infrastructures that expand possible futures beyond human capital and universalising systems.</p>
+              </article>
+              <article class="portfolio-item">
+                <div>
+                  <div class="number">05 / machines</div>
+                  <h3>Design for symbiosis.</h3>
+                </div>
+                <p>Build tender, doubt-supporting platforms for human-human, human-ecological and human-machine collaboration.</p>
+              </article>
+            </div>
+            <div class="body-grid">
+              <aside class="side-note"><span>// portfolio logic</span><br>These are not separate pillars. They are five functions required to keep the human open.</aside>
+              <div class="longform">
+                <p>The danger is closure: the closure of humans as labour, data, risk, cost, profile, dependent, consumer, surplus population or enemy. The portfolio keeps the human open.</p>
+                <p>Resistance prevents capture. Resilience prevents abandonment. Deep research prevents reduction. Optionality infrastructure prevents premature closure. New machine logics prevent machines from universalising the labour-unit worldview.</p>
+                <p>The portfolio is therefore the practical form of the deeper philosophical shift from commodity value to optionality value.</p>
+              </div>
+            </div>
+          </section>
+
+          <section id="resistance">
+            <div class="section-head">
+              <div class="section-index">08 / resistance</div>
+              <div>
+                <h2>Resistance to the capture of being human.</h2>
+                <p class="lead">Resistance is not anti-technology. It is anti-capture.</p>
+              </div>
+            </div>
+            <div class="body-grid">
+              <aside class="side-note"><span>// art</span><br>Artist resistance is not a supplement. It is one of the first infrastructures of anti-capture.</aside>
+              <div class="longform">
+                <p>Resistance is the first movement of the portfolio because the emerging economy does not merely threaten jobs. It threatens to capture being human more deeply.</p>
+                <p>Resistance means resisting labour-market abandonment. People must not be treated as obsolete because a job disappears. The loss of a role is not the loss of a human future. De-labouring must not become disposability.</p>
+                <p>Resistance also means resisting behavioural capture. The human must not become raw material for predictive systems. Attention, emotion, movement, preference, creativity, speech, intimacy, vulnerability, social relation and desire must not be treated as freely available machine inputs.</p>
+                <p>Resistance means resisting extractive legibility: the conversion of people into profiles, risk scores, productivity measures, employability ratings, biometric signatures, consumer segments, compliance dashboards or machine-readable behavioural traces.</p>
+                <p>Resistance means resisting synthetic flattening: the replacement of rich human culture, ambiguity, ritual, grief, silence, absurdity, tenderness and relational presence with endless generated content streams optimised for engagement and capture.</p>
+                <p>This is where new art forms of resistance become essential. Art is not decoration in this portfolio. It is one of the first infrastructures of anti-capture. Artists can defend the unclassified human. They can create forms that resist scanning, rituals that restore presence, public works that expose behavioural capture, performances that defend ambiguity, and cultural practices that insist not everything human should be made legible to capital or machine systems.</p>
+                <div class="quote-block">
+                  <p>Not everything human should be scanned, scored, optimised, simulated or sold.</p>
+                  <div class="quote-note"><span>// resistance claim</span> The refusal is precise: not a refusal of technology, but a refusal of commodity capture as the default machine relation.</div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section id="resilience">
+            <div class="section-head">
+              <div class="section-index">09 / resilience</div>
+              <div>
+                <h2>Resilience under de-labouring.</h2>
+                <p class="lead">Distributed universal provision is the base infrastructure of human optionality.</p>
+              </div>
+            </div>
+            <div class="body-grid">
+              <aside class="side-note"><span>// definition</span><br>De-labouring is the weakening of labour as the main route to income, identity, rhythm, contribution and recognition.</aside>
+              <div class="longform">
+                <p>Resistance alone is insufficient. If labour markets fracture, people must be held materially, socially, culturally and civically.</p>
+                <p>De-labouring does not only mean unemployment. It means the weakening of labour as the central route to income, identity, rhythm, contribution, status, social membership and recognition. Work has carried too much in modern societies. It has carried survival, dignity, routine, belonging, purpose, political legitimacy and future expectation.</p>
+                <p>If work can no longer carry these functions, they must not simply collapse. Resilience therefore means distributed universal provision.</p>
+                <p>This is not welfare after labour-market failure. It is not compensation for people who can no longer find work. It is the base infrastructure of human optionality. It guarantees that people do not need to prove labour-market usefulness before they can access the conditions of life.</p>
+                <p>Distributed universal provision includes housing, health, food, energy, connectivity, transport, care, education, culture, ecological access, public digital infrastructure and civic presence. But these should not be understood as conventional sectors. They are the conditions that prevent de-labouring from becoming abandonment.</p>
+                <p>Survival must not depend on employability. Care must not depend on productivity. Civic standing must not depend on wage status. Learning must not depend on labour-market demand. Belonging must not depend on economic function. Human development must not depend on capital’s need for workers.</p>
+                <p>Resilience is therefore not merely shock absorption. It is non-abandonment. It is the civilisational refusal to let labour displacement become human disposability.</p>
+              </div>
+            </div>
+          </section>
+
+          <section id="research">
+            <div class="section-head">
+              <div class="section-index">10 / deep research</div>
+              <div>
+                <h2>Reopening the thesis of being human.</h2>
+                <p class="lead">Deep research must study the human as embodied, relational, microbial, ecological, intergenerational, machine-coupled, doubtful, tender and tentative.</p>
+              </div>
+            </div>
+            <div class="cards">
+              <div class="card">
+                <span class="tag">research condition</span>
+                <h3>Do not reduce the human again.</h3>
+                <p>The purpose of research is not to build a new fixed taxonomy of human capacities. That would repeat the error of the labour-unit economy.</p>
+              </div>
+              <div class="card light">
+                <span class="tag">research purpose</span>
+                <h3>Keep the human open.</h3>
+                <p>The research task is to protect the human capacity to exceed every model by which the human is temporarily understood.</p>
+              </div>
+            </div>
+            <div class="body-grid">
+              <aside class="side-note"><span>// scope</span><br>Neuroscience matters, but not as reduction. Microbiome and epigenetics matter, but not as destiny. Machine coupling matters, but not as replacement.</aside>
+              <div class="longform">
+                <p>Deep research cannot be limited to labour economics, AI policy or future-of-work studies. It must reopen the thesis of being human itself.</p>
+                <p>The human is not a sealed individual. The human is not merely a brain operating a body. The human is not a productivity system. The human is a living field of sensing, meaning, relation, memory, vulnerability, imagination, judgement and becoming.</p>
+                <p>This research must include neuroscience, but not as reduction. It must include mirror systems, embodied cognition, interoception, trauma, attention, social regulation, microbiome and epigenetic entanglements, but always with humility before the fact that the human is not reducible to a mechanism.</p>
+                <p>It must include ecology, because human health, cognition and meaning are entangled with soil, food, water, climate, biodiversity, pollutants, housing, stress and place. It must include relational knowledge, because humans do not simply know as isolated individuals. We know with other humans, with bodies, with ecologies, with machines, with institutions, with cultures and with future generations.</p>
+                <p>It must include doubt, because doubt may become one of the most important forms of human value in the age of powerful machines. The capacity to question the goal, test the frame, slow the system, sense hidden harm and remain open to consequence is not inefficiency. It is higher-order intelligence.</p>
+                <p>It must include care, craft and creativity, but not as residual job categories. Care is intelligence under consequence. Craft is learning through contact with material, context and reality. Creativity is the capacity to stay with the unformed before it becomes output.</p>
+              </div>
+            </div>
+          </section>
+
+          <section id="optionality">
+            <div class="section-head">
+              <div class="section-index">11 / optionality infrastructure</div>
+              <div>
+                <h2>Universal provision. Situated optionality.</h2>
+                <p class="lead">The portfolio needs universal guarantees without universalising systems that flatten context and impose one model of the human.</p>
+              </div>
+            </div>
+            <div class="body-grid">
+              <aside class="side-note"><span>// design rule</span><br>A universal floor, but plural pathways. Shared guarantees, but local becoming. Common rights, but contextual forms of value.</aside>
+              <div class="longform">
+                <p>Optionality infrastructure is where the portfolio moves from defence to creation. It is the set of conditions that expand the possible futures of being human.</p>
+                <p>It is not about giving individuals more consumer choices. It is not about flexible pathways inside the same economy. It is not about elite optionality, where wealth buys escape, mobility and technological advantage.</p>
+                <p>It is about distributed, relational optionality: the capacity of people, communities, ecologies and machine systems to generate new pathways of contribution, care, meaning, learning, survival and world-making before existing pathways collapse.</p>
+                <p>This requires a crucial distinction between universal provision and universalising systems. Universal provision is necessary. Everyone should have access to the basic conditions of life. But universalising systems are dangerous. They impose one model of human development everywhere. They flatten context. They treat humans as generic. They convert living difference into standard pathways, standard metrics, standard services, standard progress and standardised models of flourishing.</p>
+                <p>The future of being human requires universal provision, but situated optionality. It requires a universal floor, but plural pathways. It requires shared guarantees, but local becoming. It requires common rights, but contextual forms of value. It requires machine support, but human and ecological specificity. It requires infrastructure, but not standardisation of the human.</p>
+                <p>Optionality infrastructures may include civic contribution systems beyond employment, community care networks, ecological stewardship economies, artist-led resistance institutions, post-work learning fellowships, public-interest AI labs, contribution portfolios, data trusts, rights to opacity, community-owned machine platforms, human-machine symbiosis studios, ecological observatories, embodied learning sites and public rituals for transition.</p>
+                <p>Human capital develops people for known systems of value. Optionality infrastructure keeps open the possibility of new systems of value.</p>
+              </div>
+            </div>
+          </section>
+
+          <section id="machines">
+            <div class="section-head">
+              <div class="section-index">12 / machine logics</div>
+              <div>
+                <h2>From instruction machines to tender machines.</h2>
+                <p class="lead">The deepest question of machine design is not what a machine can automate. It is what forms of human, ecological and relational optionality the machine expands or closes.</p>
+              </div>
+            </div>
+            <div class="diagram-panel" aria-label="Machine logic diagram">
+              <div class="diagram-title"><span>Flow / sequence</span><span>capture or symbiosis</span></div>
+              <svg viewBox="0 0 1040 470" role="img">
+                <defs>
+                  <marker id="arrow3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                    <path d="M 0 0 L 10 5 L 0 10 z" fill="#FFFFFF"></path>
+                  </marker>
+                </defs>
+                <rect x="36" y="48" width="245" height="130" fill="#F27F3D" stroke="#FFFFFF" stroke-width="1.5"></rect>
+                <text x="58" y="86" class="diagram-text text-dark">instruction machines</text>
+                <text x="58" y="113" class="diagram-small text-dark">command · optimise · classify</text>
+                <text x="58" y="135" class="diagram-small text-dark">automate · surveil · extract</text>
+                <line x1="281" y1="113" x2="408" y2="113" stroke="#FFFFFF" stroke-width="1.5" marker-end="url(#arrow3)"></line>
+                <rect x="409" y="48" width="245" height="130" fill="#192640" stroke="#FFFFFF" stroke-width="1.5"></rect>
+                <text x="431" y="86" class="diagram-text text-light">commodity extension</text>
+                <text x="431" y="113" class="diagram-small text-light">human as profile / signal</text>
+                <text x="431" y="135" class="diagram-small text-light">machine-owned value</text>
+                <line x1="654" y1="113" x2="781" y2="113" stroke="#FFFFFF" stroke-width="1.5" marker-end="url(#arrow3)"></line>
+                <rect x="782" y="48" width="205" height="130" fill="#F27F3D" stroke="#FFFFFF" stroke-width="1.5"></rect>
+                <text x="804" y="86" class="diagram-text text-dark">capture</text>
+                <text x="804" y="113" class="diagram-small text-dark">narrowed agency</text>
+                <text x="804" y="135" class="diagram-small text-dark">premature closure</text>
+                <line x1="158" y1="178" x2="158" y2="262" stroke="#FFFFFF" stroke-width="1.5" stroke-dasharray="8 8" marker-end="url(#arrow3)"></line>
+                <text x="180" y="224" class="diagram-small text-accent">redesign question</text>
+                <rect x="36" y="263" width="245" height="130" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1.5"></rect>
+                <text x="58" y="301" class="diagram-text text-dark">tender machines</text>
+                <text x="58" y="328" class="diagram-small text-dark">notice · question · relate</text>
+                <text x="58" y="350" class="diagram-small text-dark">repair · choose · revise</text>
+                <line x1="281" y1="328" x2="408" y2="328" stroke="#FFFFFF" stroke-width="1.5" marker-end="url(#arrow3)"></line>
+                <rect x="409" y="263" width="245" height="130" fill="#192640" stroke="#FFFFFF" stroke-width="1.5" stroke-dasharray="8 8"></rect>
+                <text x="431" y="301" class="diagram-text text-light">relational field</text>
+                <text x="431" y="328" class="diagram-small text-light">human-human · ecology</text>
+                <text x="431" y="350" class="diagram-small text-light">context · future</text>
+                <line x1="654" y1="328" x2="781" y2="328" stroke="#FFFFFF" stroke-width="1.5" marker-end="url(#arrow3)"></line>
+                <rect x="782" y="263" width="205" height="130" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1.5"></rect>
+                <text x="804" y="301" class="diagram-text text-dark">symbiosis</text>
+                <text x="804" y="328" class="diagram-small text-dark">expanded agency</text>
+                <text x="804" y="350" class="diagram-small text-dark">optionality value</text>
+                <text x="36" y="438" class="diagram-small text-light">// [inference] machine classes should be judged by formation effects: attention, doubt, agency, relation, ecology, judgement.</text>
+              </svg>
+            </div>
+            <div class="body-grid">
+              <aside class="side-note"><span>// test</span><br>A machine that increases output but reduces judgement has failed. A machine that supports care but turns care into workflow compliance has failed.</aside>
+              <div class="longform">
+                <p>The future should not be framed as humans against machines. Humans and machines are already coupled, and that coupling will intensify. The question is whether the coupling becomes symbiosis or capture.</p>
+                <p>Machines built inside commodity value will extend commodity value. They will classify, command, optimise, surveil, predict, automate and extract. They will preserve the deepest logic of the labour-unit economy even after labour has been displaced.</p>
+                <p>The alternative is to build new machine logics that expand optionality. These machine systems should not merely automate labour or extract behaviour. They should support new forms of human-human, human-ecological, human-contextual and human-machine collaboration.</p>
+                <p>They should enable human-to-human assisted by machine: systems that support translation, deliberation, memory, accessibility, listening, conflict repair and shared imagination without replacing human relation. They should enable human-to-ecology assisted by machine: systems that help communities sense soil, water, biodiversity, pollution, climate risk and ecological thresholds without reducing ecology to a dashboard. They should enable human-to-context assisted by machine: systems that help people understand situated consequences rather than abstracting decisions away from place.</p>
+                <p>The required machine classes include perception machines, dialogue machines, craft machines, ecological machines, care-supporting machines, doubt-supporting machines and meaning-supporting machines. This is the movement from instruction machines to tender machines.</p>
+                <p>A tender machine is not a machine pretending to be human. It is not a machine simulating affection. It is a machine designed to support tentativeness, humility, consequence-awareness, revision and situated judgement.</p>
+              </div>
+            </div>
+          </section>
+
+          <section id="tessellation">
+            <div class="section-head">
+              <div class="section-index">13 / tessellation</div>
+              <div>
+                <h2>Relational knowledge and the tessellation of becoming.</h2>
+                <p class="lead">The human is not an isolated individual who simply has knowledge. The human is a relational being whose knowing emerges through contact.</p>
+              </div>
+            </div>
+            <div class="diagram-panel" aria-label="Relational tessellation diagram">
+              <div class="diagram-title"><span>Field diagram</span><span>relational knowledge</span></div>
+              <svg viewBox="0 0 1040 640" role="img">
+                <defs>
+                  <marker id="arrow4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                    <path d="M 0 0 L 10 5 L 0 10 z" fill="#FFFFFF"></path>
+                  </marker>
+                </defs>
+                <rect x="402" y="255" width="236" height="110" fill="#F27F3D" stroke="#FFFFFF" stroke-width="1.5"></rect>
+                <text x="432" y="304" class="diagram-text text-dark">human becoming</text>
+                <text x="432" y="330" class="diagram-small text-dark">not a solved category</text>
+                <rect x="80" y="70" width="210" height="86" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1.5"></rect>
+                <text x="104" y="110" class="diagram-text text-dark">human ↔ human</text>
+                <text x="104" y="134" class="diagram-small text-dark">trust · care · repair</text>
+                <rect x="380" y="52" width="210" height="86" fill="#192640" stroke="#FFFFFF" stroke-width="1.5" stroke-dasharray="8 8"></rect>
+                <text x="404" y="92" class="diagram-text text-light">human ↔ body</text>
+                <text x="404" y="116" class="diagram-small text-light">interoception · trauma</text>
+                <rect x="700" y="70" width="210" height="86" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1.5"></rect>
+                <text x="724" y="110" class="diagram-text text-dark">human ↔ ecology</text>
+                <text x="724" y="134" class="diagram-small text-dark">soil · water · place</text>
+                <rect x="80" y="480" width="210" height="86" fill="#192640" stroke="#FFFFFF" stroke-width="1.5" stroke-dasharray="8 8"></rect>
+                <text x="104" y="520" class="diagram-text text-light">human ↔ culture</text>
+                <text x="104" y="544" class="diagram-small text-light">meaning · memory</text>
+                <rect x="380" y="500" width="210" height="86" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1.5"></rect>
+                <text x="404" y="540" class="diagram-text text-dark">human ↔ machine</text>
+                <text x="404" y="564" class="diagram-small text-dark">symbiosis · agency</text>
+                <rect x="700" y="480" width="210" height="86" fill="#192640" stroke="#FFFFFF" stroke-width="1.5" stroke-dasharray="8 8"></rect>
+                <text x="724" y="520" class="diagram-text text-light">human ↔ future</text>
+                <text x="724" y="544" class="diagram-small text-light">inheritance · duration</text>
+                <line x1="290" y1="113" x2="402" y2="279" stroke="#FFFFFF" stroke-width="1.5" marker-end="url(#arrow4)"></line>
+                <line x1="485" y1="138" x2="505" y2="255" stroke="#FFFFFF" stroke-width="1.5" marker-end="url(#arrow4)"></line>
+                <line x1="700" y1="113" x2="638" y2="279" stroke="#FFFFFF" stroke-width="1.5" marker-end="url(#arrow4)"></line>
+                <line x1="290" y1="523" x2="402" y2="344" stroke="#FFFFFF" stroke-width="1.5" marker-end="url(#arrow4)"></line>
+                <line x1="485" y1="500" x2="505" y2="365" stroke="#FFFFFF" stroke-width="1.5" marker-end="url(#arrow4)"></line>
+                <line x1="700" y1="523" x2="638" y2="344" stroke="#FFFFFF" stroke-width="1.5" marker-end="url(#arrow4)"></line>
+                <line x1="60" y1="608" x2="960" y2="608" stroke="#FFFFFF" stroke-width=".75" stroke-dasharray="8 8"></line>
+                <text x="60" y="626" class="diagram-small text-light">scale marker: body · household · neighbourhood · bioregion · machine layer · future generation</text>
+              </svg>
+              <div class="caption"><span>// annotation</span> The diagram uses rectangles as the atomic unit. Dashed nodes mark systemic preconditions rather than secondary importance.</div>
+            </div>
+            <div class="body-grid">
+              <aside class="side-note"><span>// epistemology</span><br>Relational knowledge is not a sub-section. It is the theory of knowing that makes the portfolio coherent.</aside>
+              <div class="longform">
+                <p>Human-to-human knowledge generates trust, care, imitation, conflict, repair, dialogue, love, teaching, belonging and civic life. Human-to-human relation cannot be reduced to information exchange. It is mutual becoming.</p>
+                <p>Human-to-body knowledge recognises that the body is not a container for intelligence. The body is part of intelligence. Hunger, breath, posture, inflammation, fatigue, movement, touch, pain, rhythm, sleep and stress shape perception, attention, judgement and meaning.</p>
+                <p>Human-to-ecology knowledge recognises that humans are not biologically sealed individuals. We are entangled with soil, food, water, microbes, pollutants, climate, biodiversity, seasonality and place. Ecology is not externality. Ecology is part of cognition, health and meaning.</p>
+                <p>Human-to-machine knowledge recognises that machines can extend perception, memory, modelling, translation, simulation and coordination, but can also capture attention, behaviour, creativity, relation and desire. The question is whether the machine relation expands optionality or intensifies closure.</p>
+                <p>Human-to-institution knowledge recognises that institutions classify people. They decide whether people appear as contributors, citizens, dependents, costs, risks, users, patients, claimants or threats. If institutions continue to recognise humans only through labour-unit categories, they will misrecognise vast forms of human value.</p>
+                <p>Human-to-culture knowledge recognises that culture is meaning infrastructure. It carries grief, ritual, memory, imagination, public language, belonging and collective interpretation. Human-to-future knowledge recognises that humans are ancestral and future-bearing. Bodies, ecologies, debts, traumas, infrastructures and institutions are inherited and transmitted.</p>
+                <p>Together these relations form a tessellation. The future human becomes through this living geometry. The response cannot therefore be individual service delivery alone. It must be relational infrastructure.</p>
+              </div>
+            </div>
+          </section>
+
+          <section id="response">
+            <div class="section-head">
+              <div class="section-index">14 / response function</div>
+              <div>
+                <h2>The place-field and the entangled response function.</h2>
+                <p class="lead">A person becomes human somewhere: in a home, street, school, clinic, library, forest, workplace, care network, machine environment, watershed, ritual site or civic assembly.</p>
+              </div>
+            </div>
+            <div class="body-grid">
+              <aside class="side-note"><span>// operating model</span><br>The response cannot be individual service delivery because the crisis is not located inside individuals.</aside>
+              <div class="longform">
+                <p>The Future of Being Human Portfolio must be place-field based because human becoming happens in context. A place-field intervention does not treat people as isolated clients, users or beneficiaries. It builds a relational field. It connects provision, recognition, ecology, culture, care, machine symbiosis, data rights, learning and contribution in one situated infrastructure.</p>
+                <p>This matters because the crisis is entangled. Housing affects nervous systems. Food affects cognition and microbiome. Ecology affects health and meaning. Machines affect attention and judgement. Civic institutions affect recognition. Labour-market collapse affects identity. Data systems affect autonomy. Care systems affect trust. Culture affects belonging. Artist resistance affects perception. Education affects doubt and agency.</p>
+                <p>These cannot be solved separately because they do not operate separately.</p>
+                <div class="quote-block">
+                  <p>Human optionality = provision × recognition × relational trust × ecological health × embodied capacity × machine agency × civic meaning × rights to opacity × doubt infrastructure × future-facing learning.</p>
+                  <div class="quote-note"><span>// annotation</span> This is not a mathematical formula. It is a design discipline. It says that optionality collapses when any one of these conditions collapses.</div>
+                </div>
+                <p>Provision without meaning can become managed dependency. Meaning without provision can become resentment. Machine capability without human agency becomes capture. Ecological repair without civic recognition becomes technocratic land management. Data legibility without rights becomes surveillance. Care without infrastructure becomes burnout. Resilience without optionality becomes mere endurance.</p>
+                <p>The practical test is whether a place-field intervention expands the conditions under which humans, ecologies and machines can generate new forms of value without reducing one another to commodities.</p>
+              </div>
+            </div>
+          </section>
+
+          <section id="meaning">
+            <div class="section-head">
+              <div class="section-index">15 / meaning</div>
+              <div>
+                <h2>Meaning infrastructure and the danger of war.</h2>
+                <p class="lead">When labour loses its role as the main provider of identity and purpose, other meaning systems fill the vacuum. Some repair. Some mobilise violence.</p>
+              </div>
+            </div>
+            <div class="body-grid">
+              <aside class="side-note"><span>// risk</span><br>War is treated here as a meaning system as well as a geopolitical event.</aside>
+              <div class="longform">
+                <p>Meaning infrastructure is essential because labour has carried identity, purpose, rhythm, status and belonging for modern societies. If labour loses this function, other meaning systems will fill the vacuum.</p>
+                <p>Some may be reparative: culture, care, ritual, civic contribution, ecological stewardship, learning, repair and human-machine creativity. Others may be violent.</p>
+                <p>War is the most dangerous because war provides prescribed meaning. It tells people who they are, what they are for, who the enemy is, why sacrifice matters and where belonging lies. It converts disorientation into obedience, resentment into mission and abandonment into mobilisation.</p>
+                <p>This is why meaning infrastructure is not decorative. It is a civilisational safety system.</p>
+                <p>Meaning infrastructure includes public culture, artist resistance, libraries, human archives, civic rituals, post-work rites of transition, intergenerational storytelling, festivals, community assemblies, sites for grief, public art and narratives of contribution beyond employment.</p>
+                <p>When labour stops organising the life story, societies need new ways to help people understand dignity, belonging, transition, contribution, loss and possibility. Without this, the collapse of labour identity may become a politics of grievance, resentment, securitisation or war.</p>
+                <p>Culture is not entertainment after production. Culture is the architecture through which a society remembers, grieves, imagines, repairs and renews itself.</p>
+              </div>
+            </div>
+          </section>
+
+          <section id="intelligence">
+            <div class="section-head">
+              <div class="section-index">16 / future intelligence</div>
+              <div>
+                <h2>Doubt, tenderness and tentativeness.</h2>
+                <p class="lead">A civilisation built only on certainty, scale and optimisation will be brittle.</p>
+              </div>
+            </div>
+            <div class="definition">
+              <div class="term">Doubt</div>
+              <div class="desc"><p>Doubt is disciplined openness to consequence. It is the capacity to question goals, test frames, sense hidden harm, pause before consequence and remain open to revision.</p></div>
+            </div>
+            <div class="definition">
+              <div class="term">Tenderness</div>
+              <div class="desc"><p>Tenderness is not sentimentality. It is the capacity to remain responsive to vulnerability, fragility and the unknowability of another being.</p></div>
+            </div>
+            <div class="definition">
+              <div class="term">Tentativeness</div>
+              <div class="desc"><p>Tentativeness is not indecision. It is the refusal to act as if the world were fully knowable in advance.</p></div>
+            </div>
+            <div class="body-grid">
+              <aside class="side-note"><span>// machine implication</span><br>Powerful systems without these capacities mistake the map for the territory, the metric for meaning, and the target for the living system.</aside>
+              <div class="longform">
+                <p>The labour-unit economy valued execution. Machine systems often intensify this: they pursue goals, optimise outputs, accelerate decisions and reduce friction. But the future of being human requires intelligence that can question goals, test frames, sense hidden harm, pause before consequence and remain open to revision.</p>
+                <p>These capacities matter because powerful systems without doubt, tenderness and tentativeness become dangerous. They mistake the map for the territory, the metric for the meaning, the optimisation target for the living system and the instruction for the act.</p>
+                <p>A radically varied planet requires forms of intelligence that can hold ambiguity, respond to context, recognise harm, repair relationship and act with humility. This is why the future of being human must reject universalising systems that impose one model of value everywhere. It must build situated systems that can remain open to context.</p>
+                <p>The future human is not merely rational, productive or creative. The future human is doubtful, tender, tentative, ecological, relational, machine-coupled and still becoming.</p>
+              </div>
+            </div>
+          </section>
+
+          <section id="evaluation">
+            <div class="section-head">
+              <div class="section-index">17 / evaluation</div>
+              <div>
+                <h2>Measure without closing the human.</h2>
+                <p class="lead">The test is not whether the human becomes more legible to the system. The test is whether the system becomes more capable of holding the human open.</p>
+              </div>
+            </div>
+            <div class="body-grid">
+              <aside class="side-note"><span>// primary question</span><br>Has the option-field of being human expanded?</aside>
+              <div class="longform">
+                <p>The portfolio will require evaluation, but evaluation must not reproduce the old logic of reduction. The test cannot simply be output, efficiency, employment, productivity, engagement, service uptake or cost reduction. Those may tell us something, but they cannot become the final measure of human becoming.</p>
+                <p>The primary evaluative question should be whether the option-field of being human has expanded. This means asking whether people are recognised beyond labour-market productivity; whether displaced people are held in becoming rather than managed as surplus; whether forms of care, repair, ecological stewardship and civic contribution are becoming visible; whether people are protected from behavioural capture; whether they have rights over how they are made legible; whether machines expand agency, judgement, relation and ecological awareness; whether communities are more capable of deliberation, repair and meaning-making; whether people are connected to place, body, ecology and future generations; whether new forms of contribution are emerging before the economy knows how to price them; and whether the human, the ecological and the machine are being held in symbiosis rather than reduced to extraction.</p>
+                <p>If a system increases output but narrows agency, it has failed. If it provides services but deepens dependency, it has failed. If it personalises experience but intensifies surveillance, it has failed. If it deploys machines but reduces judgement, it has failed. If it recognises people only by scanning them, it has failed. If it protects humans only by containing them, it has failed.</p>
+              </div>
+            </div>
+          </section>
+
+          <section id="close">
+            <div class="section-head">
+              <div class="section-index">18 / closing thesis</div>
+              <div>
+                <h2>The task is not to save the labour-unit human.</h2>
+                <p class="lead">The task is to build the conditions through which humans, ecologies and machines can co-create new pathways of becoming before abandonment, capture or violence becomes the default.</p>
+              </div>
+            </div>
+            <div class="body-grid">
+              <aside class="side-note"><span>// closing claim</span><br>The human is not a solved category. The human is a becoming.</aside>
+              <div class="longform">
+                <p>This means resisting commodification without retreating from technology. It means building resilience without reducing people to service recipients. It means researching the human without turning the expanded human into a new exploitable taxonomy. It means building universal provision without building universalising systems. It means designing machines that support doubt, tenderness, tentativeness and situated judgement rather than machines that merely optimise, classify and command.</p>
+                <p>It means building cultures, institutions and infrastructures that recognise human value before it is productive, after it is displaced and beyond what the present economy can classify.</p>
+                <p>The future of being human depends on whether civilisation can protect becoming from premature closure.</p>
+                <div class="quote-block">
+                  <p>Not merely employed. Not merely provisioned. Not merely entertained. Not merely managed. Not merely augmented. Not merely measured. Discoverable.</p>
+                  <div class="quote-note"><span>// purpose</span> That is the purpose of the Future of Being Human Portfolio.</div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section id="references">
+            <div class="section-head">
+              <div class="section-index">19 / external citations</div>
+              <div>
+                <h2>External citations and source terrain.</h2>
+                <p class="lead">This paper is standalone. The sources below are external reference points that anchor the wider terrain of labour exposure, behavioural extraction, embodied cognition, ecological interdependence, AI governance and commons-based institutional design.</p>
+              </div>
+            </div>
+            <div class="body-grid">
+              <aside class="side-note"><span>// citation logic</span><br>These sources do not replace the paper’s argument. They locate its claims in wider research and policy fields.</aside>
+              <div class="longform">
+                <div class="references-list">
+                  <article class="reference-item accent">
+                    <div class="reference-number">01 / labour exposure</div>
+                    <h3 class="reference-title"><a href="https://www.ilo.org/publications/generative-ai-and-jobs-global-analysis-potential-effects-job-quantity-and" target="_blank" rel="noopener">ILO — Generative AI and Jobs: A Global Analysis of Potential Effects on Job Quantity and Quality</a></h3>
+                    <div class="reference-meta">International Labour Organization / 2023</div>
+                    <div class="reference-use">Used as external context for AI exposure, task transformation, augmentation and labour-market disruption.</div>
+                  </article>
+                  <article class="reference-item">
+                    <div class="reference-number">02 / macro exposure</div>
+                    <h3 class="reference-title"><a href="https://www.imf.org/-/media/files/publications/sdn/2024/english/sdnea2024001.pdf" target="_blank" rel="noopener">IMF — Gen-AI: Artificial Intelligence and the Future of Work</a></h3>
+                    <div class="reference-meta">International Monetary Fund / Staff Discussion Note / 2024</div>
+                    <div class="reference-use">Supports the claim that AI exposure is economy-wide and especially material for cognitive-task labour.</div>
+                  </article>
+                  <article class="reference-item light">
+                    <div class="reference-number">03 / behavioural commodity</div>
+                    <h3 class="reference-title"><a href="https://www.hbs.edu/faculty/Pages/item.aspx?num=56791" target="_blank" rel="noopener">Shoshana Zuboff — The Age of Surveillance Capitalism</a></h3>
+                    <div class="reference-meta">Harvard Business School faculty listing / 2019</div>
+                    <div class="reference-use">Provides an external frame for human experience, behaviour and prediction as a new frontier of extraction.</div>
+                  </article>
+                  <article class="reference-item">
+                    <div class="reference-number">04 / commodity form</div>
+                    <h3 class="reference-title"><a href="https://books.google.com/books/about/The_Great_Transformation.html?id=D_8MAQAAIAAJ" target="_blank" rel="noopener">Karl Polanyi — The Great Transformation</a></h3>
+                    <div class="reference-meta">Originally published 1944 / later editions</div>
+                    <div class="reference-use">Informs the paper’s treatment of labour as a socially dangerous commodity form when separated from living relations.</div>
+                  </article>
+                  <article class="reference-item">
+                    <div class="reference-number">05 / value creation</div>
+                    <h3 class="reference-title"><a href="https://marianamazzucato.com/books/the-value-of-everything/" target="_blank" rel="noopener">Mariana Mazzucato — The Value of Everything</a></h3>
+                    <div class="reference-meta">Making and Taking in the Global Economy / 2018</div>
+                    <div class="reference-use">Situates the paper’s distinction between value creation, value extraction and the need to rethink what counts as value.</div>
+                  </article>
+                  <article class="reference-item">
+                    <div class="reference-number">06 / human development</div>
+                    <h3 class="reference-title"><a href="https://iep.utm.edu/sen-cap/" target="_blank" rel="noopener">Amartya Sen — The Capability Approach</a></h3>
+                    <div class="reference-meta">Internet Encyclopedia of Philosophy / overview</div>
+                    <div class="reference-use">Background for understanding development beyond output and income, while the paper extends this toward relational optionality.</div>
+                  </article>
+                  <article class="reference-item light">
+                    <div class="reference-number">07 / embodied cognition</div>
+                    <h3 class="reference-title"><a href="https://plato.stanford.edu/entries/embodied-cognition/" target="_blank" rel="noopener">Stanford Encyclopedia of Philosophy — Embodied Cognition</a></h3>
+                    <div class="reference-meta">Lawrence Shapiro / 2021</div>
+                    <div class="reference-use">External grounding for the paper’s claim that cognition is not reducible to abstract symbol processing detached from bodies and worlds.</div>
+                  </article>
+                  <article class="reference-item">
+                    <div class="reference-number">08 / extended mind</div>
+                    <h3 class="reference-title"><a href="https://academic.oup.com/analysis/article-abstract/58/1/7/153111" target="_blank" rel="noopener">Andy Clark and David Chalmers — The Extended Mind</a></h3>
+                    <div class="reference-meta">Analysis, Volume 58, Issue 1 / 1998</div>
+                    <div class="reference-use">External grounding for human cognition as partly extended through tools, environments and external systems.</div>
+                  </article>
+                  <article class="reference-item">
+                    <div class="reference-number">09 / ecological interdependence</div>
+                    <h3 class="reference-title"><a href="https://www.who.int/health-topics/one-health" target="_blank" rel="noopener">WHO — One Health</a></h3>
+                    <div class="reference-meta">World Health Organization / health topic</div>
+                    <div class="reference-use">Supports the paper’s human-to-ecology logic by recognising the interdependence of human, animal and ecosystem health.</div>
+                  </article>
+                  <article class="reference-item accent">
+                    <div class="reference-number">10 / nature values</div>
+                    <h3 class="reference-title"><a href="https://www.unep.org/resources/report/assessment-report-diverse-values-and-valuation-nature" target="_blank" rel="noopener">IPBES / UNEP — Assessment Report on Diverse Values and Valuation of Nature</a></h3>
+                    <div class="reference-meta">IPBES assessment approved by 139 Member States / 2022</div>
+                    <div class="reference-use">Supports the paper’s move away from narrow market valuation toward plural values of ecology and place.</div>
+                  </article>
+                  <article class="reference-item">
+                    <div class="reference-number">11 / commons governance</div>
+                    <h3 class="reference-title"><a href="https://www.cambridge.org/core/books/governing-the-commons/7AB7AE11BADA84409C34815CC288CD79" target="_blank" rel="noopener">Elinor Ostrom — Governing the Commons</a></h3>
+                    <div class="reference-meta">Cambridge University Press / 1990</div>
+                    <div class="reference-use">Background for distributed, community-governed infrastructures beyond simple market or central-state models.</div>
+                  </article>
+                  <article class="reference-item">
+                    <div class="reference-number">12 / AI governance</div>
+                    <h3 class="reference-title"><a href="https://www.oecd.org/en/topics/sub-issues/ai-principles.html" target="_blank" rel="noopener">OECD — AI Principles</a></h3>
+                    <div class="reference-meta">Adopted 2019 / updated 2024</div>
+                    <div class="reference-use">External governance reference for trustworthy AI, human rights, democratic values, accountability and human agency.</div>
+                  </article>
+                  <article class="reference-item light">
+                    <div class="reference-number">13 / AI risk</div>
+                    <h3 class="reference-title"><a href="https://www.nist.gov/itl/ai-risk-management-framework" target="_blank" rel="noopener">NIST — Artificial Intelligence Risk Management Framework</a></h3>
+                    <div class="reference-meta">National Institute of Standards and Technology / AI RMF 1.0 / 2023</div>
+                    <div class="reference-use">Grounds the paper’s concern with context, risk, accountability and the social effects of AI systems.</div>
+                  </article>
+                </div>
+              </div>
+            </div>
+          </section>
+        </main>
+      </div>
+
+      <footer class="wrap footer">
+        <div class="footer-grid">
+          <div>
+            <h2>Future of Being Human</h2>
+            <p class="lead">A portfolio for keeping the human open after labour-unit valuation.</p>
+          </div>
+          <div class="source-note">
+            <p>Written and built by Indy Johar. With credit to contributions from Adam Purvis, Eunsoo Lee and Amelia Kuch.</p>
+            <p>Document register: dusk tritone palette, structural diagrams, negative space, precise annotations and embedded visual logic.</p>
+            <p>Concept frame: labour-unit collapse, behavioural commodity capture, resistance, resilience, deep research, relational optionality infrastructure and human-machine-ecological symbiosis.</p>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </div>
+</body>
+</html>
