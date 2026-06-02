@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <!-- Grid pattern matching the page background -->
+    <pattern id="grid" x="0" y="0" width="89" height="89" patternUnits="userSpaceOnUse">
+      <rect width="89" height="89" fill="#192640"/>
+      <rect x="33" y="0" width="1" height="89" fill="#ffffff" opacity="0.06"/>
+    </pattern>
+    <!-- Horizontal rule color -->
+  </defs>
+
+  <!-- Background with subtle grid -->
+  <rect width="1200" height="630" fill="url(#grid)"/>
+
+  <!-- Left orange accent bar -->
+  <rect x="0" y="0" width="6" height="630" fill="#F27F3D"/>
+
+  <!-- Top-right orange accent line -->
+  <line x1="72" y1="0" x2="1200" y2="0" stroke="#F27F3D" stroke-width="1.5"/>
+
+  <!-- Bottom rule -->
+  <line x1="72" y1="629" x2="1200" y2="629" stroke="#ffffff" stroke-width="1" opacity="0.25"/>
+
+  <!-- Dark Matter Labs wordmark / kicker -->
+  <text x="72" y="80"
+    font-family="'DM Mono', 'Courier New', monospace"
+    font-size="13"
+    fill="#F27F3D"
+    letter-spacing="0.12em"
+    text-anchor="start">DARK MATTER LABS · DM04 / BEING HUMAN</text>
+
+  <!-- Thin rule under kicker -->
+  <line x1="72" y1="96" x2="380" y2="96" stroke="#F27F3D" stroke-width="1" opacity="0.5"/>
+
+  <!-- Main headline -->
+  <text x="72" y="230"
+    font-family="'Inter', 'Helvetica Neue', Arial, sans-serif"
+    font-size="92"
+    font-weight="450"
+    fill="#ffffff"
+    letter-spacing="-0.035em">Future of</text>
+  <text x="72" y="338"
+    font-family="'Inter', 'Helvetica Neue', Arial, sans-serif"
+    font-size="92"
+    font-weight="450"
+    fill="#ffffff"
+    letter-spacing="-0.035em">Being Human</text>
+
+  <!-- Subtitle / em -->
+  <text x="72" y="408"
+    font-family="'Inter', 'Helvetica Neue', Arial, sans-serif"
+    font-size="28"
+    font-weight="350"
+    fill="#F27F3D"
+    letter-spacing="-0.02em">An Existential Crisis</text>
+
+  <!-- Description text -->
+  <text x="72" y="494"
+    font-family="'DM Mono', 'Courier New', monospace"
+    font-size="14"
+    fill="#ffffff"
+    letter-spacing="0.02em"
+    opacity="0.55">On labour-unit collapse, behavioural commodity capture,</text>
+  <text x="72" y="514"
+    font-family="'DM Mono', 'Courier New', monospace"
+    font-size="14"
+    fill="#ffffff"
+    letter-spacing="0.02em"
+    opacity="0.55">and what it means to be human in the age of AI.</text>
+
+  <!-- Concept paper tag -->
+  <rect x="72" y="555" width="148" height="28" rx="2" fill="none" stroke="#F27F3D" stroke-width="1"/>
+  <text x="88" y="574"
+    font-family="'DM Mono', 'Courier New', monospace"
+    font-size="12"
+    fill="#F27F3D"
+    letter-spacing="0.1em">CONCEPT PAPER</text>
+
+  <!-- Right-side decorative diagram element -->
+  <!-- Simplified "collapse" arc / funnel suggesting the labour-unit diagram -->
+  <g opacity="0.18">
+    <!-- Outer arch -->
+    <path d="M 820 120 Q 1100 130 1150 320 Q 1100 510 820 520" fill="none" stroke="#ffffff" stroke-width="1.5"/>
+    <!-- Mid arch -->
+    <path d="M 820 180 Q 1020 190 1060 320 Q 1020 450 820 460" fill="none" stroke="#F27F3D" stroke-width="1.5"/>
+    <!-- Inner arch -->
+    <path d="M 820 240 Q 940 250 970 320 Q 940 390 820 400" fill="none" stroke="#ffffff" stroke-width="1.5"/>
+    <!-- Collapse point dot -->
+    <circle cx="970" cy="320" r="6" fill="#F27F3D" opacity="0.9"/>
+    <!-- Horizontal axis -->
+    <line x1="820" y1="320" x2="1160" y2="320" stroke="#ffffff" stroke-width="0.75" stroke-dasharray="4 4"/>
+  </g>
+
+  <!-- Right label for diagram -->
+  <text x="978" y="314"
+    font-family="'DM Mono', 'Courier New', monospace"
+    font-size="11"
+    fill="#F27F3D"
+    opacity="0.6"
+    letter-spacing="0.08em">COLLAPSE</text>
+</svg>
